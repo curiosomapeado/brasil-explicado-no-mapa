@@ -3,84 +3,126 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Curioso Mapeado — Links</title>
-<meta name="description" content="O mundo explicado no mapa. Almanaque O Brasil Explicado no Mapa, vídeos de geografia e curiosidades em mapas 3D e o guia Mapas que Prendem.">
+<title>Curioso Mapeado — links</title>
+<meta name="description" content="Todos os links do Curioso Mapeado: almanaque Brasil Explicado no Mapa, Mapas que Prendem, YouTube, TikTok, Instagram, Facebook, Threads, Pinterest e X.">
+<meta name="theme-color" content="#060D18">
+<meta property="og:title" content="Curioso Mapeado — links">
+<meta property="og:description" content="O mundo explicado no mapa. Curiosidades de geografia em vídeos curtos, todos os dias.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/img-01.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#060D18;--bg2:#0B1729;--creme:#F2EDE2;--dourado:#F5C518;--coral:#FF6A4D;--muted:#9FB0C3}
+:root{--navy:#060D18;--navy2:#0B1729;--creme:#F2EDE2;--dourado:#F5C518;--coral:#FF6A4D;--linha:rgba(242,237,226,.14)}
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:radial-gradient(120% 60% at 50% 0%,#10233F 0%,var(--bg) 60%);color:var(--creme);font-family:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh;padding:28px 18px 40px}
-.wrap{max-width:480px;margin:0 auto}
-.coords{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;display:flex;justify-content:space-between;border-bottom:2px solid var(--dourado);padding-bottom:10px;margin-bottom:30px}
-.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--dourado);display:block;margin:0 auto 16px}
-h1{font-size:30px;font-weight:900;text-align:center;letter-spacing:-.01em}
-.tagline{text-align:center;color:var(--muted);font-size:15px;margin:8px 0 6px;line-height:1.5}
-.handle{text-align:center;font-family:'IBM Plex Mono',monospace;color:var(--dourado);font-size:13px;letter-spacing:.08em;margin-bottom:28px}
-a.link{display:flex;align-items:center;gap:14px;background:var(--bg2);border:1.5px solid #1E3350;border-radius:16px;padding:16px 18px;margin-bottom:12px;color:var(--creme);text-decoration:none;transition:border-color .15s,transform .15s}
-a.link:hover,a.link:active{border-color:var(--dourado);transform:translateY(-1px)}
-a.link .ico{font-size:24px;flex:0 0 34px;text-align:center}
-a.link .txt{flex:1}
-a.link .t{font-weight:800;font-size:16px;line-height:1.25}
-a.link .s{color:var(--muted);font-size:13px;margin-top:2px;line-height:1.35}
-a.link .seta{color:var(--dourado);font-weight:900}
-a.destaque{background:linear-gradient(135deg,#3A2E04,#141F33);border-color:var(--dourado)}
-.badge{display:inline-block;background:var(--coral);color:#fff;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:3px 9px;margin-bottom:5px}
-.secao{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:var(--coral);text-transform:uppercase;font-weight:700;margin:26px 0 12px}
-.rodape{text-align:center;color:var(--muted);font-size:12px;margin-top:32px;line-height:1.6}
-.rodape .serif{font-family:Georgia,serif;font-style:italic;color:var(--dourado)}
+body{font-family:'Archivo',system-ui,sans-serif;color:var(--creme);min-height:100vh;background:radial-gradient(640px 420px at 85% -5%,rgba(245,197,24,.16),transparent 60%),radial-gradient(560px 420px at -10% 30%,rgba(255,106,77,.13),transparent 60%),linear-gradient(rgba(242,237,226,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(242,237,226,.035) 1px,transparent 1px),linear-gradient(180deg,var(--navy),var(--navy2) 55%,var(--navy));background-size:auto,auto,44px 44px,44px 44px,auto}
+.wrap{max-width:520px;margin:0 auto;padding:34px 20px 46px}
+.coords{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,237,226,.55);display:flex;justify-content:space-between;margin-bottom:30px}
+.coords b{color:var(--dourado);font-weight:600}
+.topo{text-align:center;margin-bottom:8px}
+.avatar-anel{width:116px;height:116px;margin:0 auto 18px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,var(--dourado),var(--coral),var(--dourado));box-shadow:0 18px 44px rgba(0,0,0,.5),0 0 0 6px rgba(245,197,24,.08)}
+.avatar{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:3px solid var(--navy)}
+h1{font-size:36px;font-weight:900;letter-spacing:-.02em;line-height:1.05}
+h1 .dourado{color:var(--dourado)}
+.tagline{margin:12px auto 0;max-width:400px;font-size:15.5px;line-height:1.55;color:rgba(242,237,226,.78)}
+.handle{display:inline-block;margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.06em;color:var(--dourado);border:1px solid rgba(245,197,24,.45);background:rgba(245,197,24,.07);padding:6px 14px;border-radius:999px}
+.secao{display:flex;align-items:center;gap:14px;margin:34px 2px 14px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(242,237,226,.6)}
+.secao::before,.secao::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--linha),transparent)}
+a.link{display:flex;align-items:center;gap:15px;text-decoration:none;color:var(--creme);background:linear-gradient(135deg,rgba(242,237,226,.07),rgba(242,237,226,.025));border:1px solid var(--linha);border-radius:18px;padding:14px 16px;margin-bottom:12px;box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+a.link:hover,a.link:focus-visible{transform:translateY(-2px);border-color:rgba(245,197,24,.65);box-shadow:0 16px 34px rgba(0,0,0,.4);outline:none}
+.ico{flex:0 0 50px;width:50px;height:50px;border-radius:15px;background:var(--creme);display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px rgba(6,13,24,.08),0 6px 16px rgba(0,0,0,.3)}
+.ico svg{width:27px;height:27px;display:block}
+.txt{flex:1;min-width:0}
+.t{font-size:17px;font-weight:800;letter-spacing:-.01em;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.s{font-size:13.5px;line-height:1.45;color:rgba(242,237,226,.68);margin-top:3px}
+.seta{flex:0 0 auto;width:32px;height:32px;border-radius:50%;border:1px solid var(--linha);display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--dourado)}
+.badge{font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--coral);color:#fff;padding:3px 9px;border-radius:999px}
+a.destaque{background:linear-gradient(120deg,var(--dourado),#FFD84D 55%,#FFB03A);color:var(--navy);border-color:rgba(245,197,24,.8)}
+a.destaque .s{color:rgba(6,13,24,.72)}
+a.destaque .ico{background:var(--navy);color:var(--dourado)}
+a.destaque .seta{border-color:rgba(6,13,24,.3);color:var(--navy)}
+a.destaque2{background:linear-gradient(120deg,var(--coral),#FF8A5C);color:#fff;border-color:rgba(255,106,77,.8)}
+a.destaque2 .s{color:rgba(255,255,255,.85)}
+a.destaque2 .ico{background:var(--navy);color:var(--creme)}
+a.destaque2 .badge{background:var(--navy);color:var(--dourado)}
+a.destaque2 .seta{border-color:rgba(255,255,255,.45);color:#fff}
+.rodape{text-align:center;margin-top:38px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.1em;line-height:1.9;color:rgba(242,237,226,.5);text-transform:uppercase}
+.rodape b{color:var(--dourado);font-weight:600}
+@media (max-width:420px){h1{font-size:31px}.wrap{padding:26px 16px 40px}.ico{flex-basis:46px;width:46px;height:46px}}
+@media (prefers-reduced-motion:reduce){a.link{transition:none}a.link:hover{transform:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="coords"><span>23°33′S · 46°38′O</span><span>Curioso Mapeado</span></div>
-  <img class="avatar" src="img/img-01.jpg" alt="Curioso Mapeado">
-  <h1>Curioso Mapeado</h1>
-  <p class="tagline">🌍 O mundo explicado no mapa<br>Geografia e história em mapas 3D, todos os dias</p>
-  <p class="handle">@curiosomapeado</p>
+<main class="wrap">
+  <div class="coords"><span><b>●</b> 15°47′S · 47°53′O</span><span>BRASIL</span></div>
 
-  <a class="link destaque" href="https://brasil-explicado-no-mapa.vercel.app/?utm_source=bio&utm_medium=links&utm_campaign=almanaque">
-    <span class="ico">🇧🇷</span>
-    <span class="txt"><span class="badge">Novo</span><div class="t">Almanaque O Brasil Explicado no Mapa</div><div class="s">50 curiosidades em mapas de satélite · a partir de R$ 27</div></span>
+  <header class="topo">
+    <div class="avatar-anel"><img class="avatar" src="img/img-01.jpg" alt="Curioso Mapeado"></div>
+    <h1>Curioso <span class="dourado">Mapeado</span></h1>
+    <p class="tagline">O mundo explicado no mapa. Curiosidades de geografia em vídeos curtos, todos os dias.</p>
+    <span class="handle">@curiosomapeado</span>
+  </header>
+
+  <div class="secao">Em destaque</div>
+
+  <a class="link destaque" href="https://brasil-explicado-no-mapa.vercel.app/?utm_source=bio&utm_medium=links">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7"/></svg></span>
+    <span class="txt"><span class="t">Almanaque Brasil Explicado no Mapa <span class="badge">Novo</span></span><span class="s" style="display:block">50 curiosidades em mapas de satélite · a partir de R$ 27</span></span>
     <span class="seta">→</span>
   </a>
 
-  <div class="secao">Assista</div>
+  <a class="link destaque2" href="https://mapas-que-prendem.vercel.app/?utm_source=bio&utm_medium=links">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+    <span class="txt"><span class="t">Mapas que Prendem <span class="badge">Para criadores</span></span><span class="s" style="display:block">Crie seu canal de vídeos de mapa com IA — método + prompts</span></span>
+    <span class="seta">→</span>
+  </a>
+
+  <div class="secao">Assista e acompanhe</div>
+
   <a class="link" href="https://www.youtube.com/@curiosomapeado">
-    <span class="ico">▶️</span>
-    <span class="txt"><div class="t">YouTube</div><div class="s">Vídeos e Shorts de mapas animados</div></span>
+    <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></span>
+    <span class="txt"><span class="t">YouTube</span><span class="s" style="display:block">Shorts de mapas, todo dia</span></span>
     <span class="seta">→</span>
   </a>
+
   <a class="link" href="https://www.tiktok.com/@curiosomapeado">
-    <span class="ico">🎵</span>
-    <span class="txt"><div class="t">TikTok</div><div class="s">Curiosidades rápidas no mapa</div></span>
+    <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#000" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></span>
+    <span class="txt"><span class="t">TikTok</span><span class="s" style="display:block">O mesmo conteúdo, no seu feed</span></span>
     <span class="seta">→</span>
   </a>
+
   <a class="link" href="https://www.instagram.com/curiosomapeado/">
-    <span class="ico">📸</span>
-    <span class="txt"><div class="t">Instagram</div><div class="s">Reels, carrosséis e infográficos</div></span>
+    <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FEDA75"/><stop offset="35%" stop-color="#FA7E1E"/><stop offset="60%" stop-color="#D62976"/><stop offset="82%" stop-color="#962FBF"/><stop offset="100%" stop-color="#4F5BD5"/></linearGradient></defs><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4" fill="none" stroke="url(#ig)" stroke-width="2.1"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="url(#ig)" stroke-width="2.1"/><circle cx="17.4" cy="6.6" r="1.45" fill="#D62976"/></svg></span>
+    <span class="txt"><span class="t">Instagram</span><span class="s" style="display:block">Reels, carrosséis e infográficos</span></span>
     <span class="seta">→</span>
   </a>
+
   <a class="link" href="https://www.facebook.com/curiosomapeado">
-    <span class="ico">👍</span>
-    <span class="txt"><div class="t">Facebook</div><div class="s">A página do Curioso Mapeado</div></span>
+    <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg></span>
+    <span class="txt"><span class="t">Facebook</span><span class="s" style="display:block">A página do Curioso Mapeado</span></span>
     <span class="seta">→</span>
   </a>
+
   <a class="link" href="https://www.threads.net/@curiosomapeado">
-    <span class="ico">🧵</span>
-    <span class="txt"><div class="t">Threads</div><div class="s">Curiosidades em texto, todos os dias</div></span>
+    <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#000" d="M12.186 2.045c-5.5.029-10.1 3.863-10.624 9.108l-.018.175.018.175c.518 5.271 5.123 9.1 10.624 9.124l.116.002.116-.002c5.336-.024 9.548-3.652 10.078-8.648l.014-.144-.014-.143c-.424-4.093-3.698-6.9-7.966-6.928h-.078c-2.543.017-4.7 1.3-5.694 3.366-.208.433-.357.9-.444 1.39a5.44 5.44 0 0 0-.082.97c.01 2.852 2.184 4.933 5.189 4.964l.056.001c2.028-.015 3.55-1.27 3.852-3.117.034-.214.05-.432.047-.65-.018-1.711-1.31-2.965-3.131-2.991h-.046c-.98.01-1.789.493-2.223 1.315a2.5 2.5 0 0 0-.289 1.09l2.29.29c.01-.074.028-.147.056-.217.13-.324.46-.52.98-.527.78.012 1.278.484 1.289 1.242a2.7 2.7 0 0 1-.02.36c-.143.943-.86 1.51-1.97 1.524-1.733-.018-2.923-1.107-2.934-2.77.002-.222.02-.444.055-.663.056-.31.151-.61.284-.895.611-1.272 1.97-2.05 3.676-2.061h.06c2.915.02 5.125 1.879 5.389 4.521l.006.066-.006.065c-.42 3.957-3.729 6.793-8.021 6.813l-.087.001-.087-.001c-4.385-.02-8.023-3.04-8.452-7.21l-.007-.07.007-.07c.43-4.193 4.068-7.217 8.452-7.237l.087-.001.087.001c2.71.013 5.125 1.19 6.65 3.24l1.85-1.35C19.51 3.63 16.22 2.06 12.3 2.046l-.114-.001z"/></svg></span>
+    <span class="txt"><span class="t">Threads</span><span class="s" style="display:block">Curiosidades em texto, todos os dias</span></span>
     <span class="seta">→</span>
   </a>
 
-  <div class="secao">Para criadores</div>
-  <a class="link" href="https://mapas-que-prendem.vercel.app/?utm_source=bio&utm_medium=links">
-    <span class="ico">🗺️</span>
-    <span class="txt"><div class="t">Mapas que Prendem</div><div class="s">Crie seu canal de vídeos de mapa com Claude Code · R$ 19,90</div></span>
+  <a class="link" href="https://br.pinterest.com/curiosomapeado/">
+    <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#E60023" d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146.938.29 1.931.446 2.962.446 6.627 0 11.985-5.365 11.985-11.987C23.97 5.39 18.62.026 12.017 0z"/></svg></span>
+    <span class="txt"><span class="t">Pinterest</span><span class="s" style="display:block">Mapas e infográficos para salvar</span></span>
     <span class="seta">→</span>
   </a>
 
-  <p class="rodape"><span class="serif">O mundo explicado no mapa.</span><br>Curioso Mapeado · curiosomapeado@gmail.com</p>
-</div>
+  <a class="link" href="https://x.com/curiosomapeado">
+    <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#000" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></span>
+    <span class="txt"><span class="t">X</span><span class="s" style="display:block">Curiosidades em posts curtos</span></span>
+    <span class="seta">→</span>
+  </a>
+
+  <footer class="rodape">O mundo explicado no mapa<br><b>Curioso Mapeado</b> · @curiosomapeado</footer>
+</main>
 </body>
 </html>
