@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O Brasil Explicado no Mapa — Almanaque Visual do Curioso Mapeado</title>
+<meta name="description" content="50 curiosidades do Brasil contadas em mapas de satélite, rankings e números conferidos. Almanaque visual em PDF, com quiz final.">
+<style>
+:root{--bg:#060D18;--panel:#0B1729;--panel2:#102038;--creme:#F2EDE2;--dourado:#F5C518;--coral:#FF6A4D;--muted:#AEB3BC;--linha:#2A3B57}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--creme);font-family:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:72px 0;border-top:1px solid var(--linha)}
+.coords{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:13px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;display:flex;justify-content:space-between;border-bottom:2px solid var(--dourado);padding-bottom:12px;margin-bottom:36px}
+.coords b{color:var(--dourado);font-weight:600}
+h1{font-size:clamp(44px,8vw,92px);line-height:.98;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+h2{font-size:clamp(32px,5.4vw,56px);line-height:1.05;font-weight:900;text-transform:uppercase;margin-bottom:18px}
+h1 .ouro,h2 .ouro{color:var(--dourado)}
+.serif{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;text-transform:none;color:var(--dourado)}
+.lead{font-size:clamp(18px,2.6vw,23px);color:#E6E1D4;max-width:720px}
+.kicker{font-family:'IBM Plex Mono',monospace;color:var(--coral);letter-spacing:.16em;font-size:14px;font-weight:700;text-transform:uppercase;margin-bottom:16px}
+.hero{padding:34px 0 72px;border-top:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero img.capa{width:100%;border-radius:20px;border:2px solid var(--dourado);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.chip{font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;border:1.5px solid var(--dourado);border-radius:999px;padding:7px 16px}
+.btn{display:inline-block;background:var(--dourado);color:#060D18;font-weight:900;text-transform:uppercase;text-decoration:none;padding:18px 34px;border-radius:14px;font-size:18px;letter-spacing:.02em}
+.btn:hover{background:#ffd83d}
+.btn.ghost{background:transparent;color:var(--creme);border:2px solid var(--linha)}
+.micro{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--muted);margin-top:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:var(--panel);border:1px solid var(--linha);border-radius:18px;padding:28px}
+.card h3{font-size:22px;margin-bottom:10px}
+.card p{color:#D8D3C6}
+.num{font-size:52px;font-weight:900;color:var(--dourado);line-height:1}
+.rota{counter-reset:parada}
+.parada{display:flex;gap:22px;padding:24px 0;border-bottom:1px dashed var(--linha)}
+.parada .pin{flex:0 0 58px;height:58px;border-radius:50%;background:var(--coral);color:#060D18;font-weight:900;font-size:24px;display:flex;align-items:center;justify-content:center}
+.parada h3{font-size:24px;text-transform:uppercase}
+.parada p{color:#D8D3C6;max-width:760px}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.galeria img,.dentro img{width:100%;border-radius:14px;border:1px solid var(--linha)}
+.dentro{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bloco{background:var(--panel);border:1px solid var(--linha);border-radius:18px;padding:26px;margin-bottom:18px}
+.bloco h3{text-transform:uppercase;font-size:21px;margin-bottom:14px}
+.bloco h3 em{color:var(--coral);font-style:normal;font-family:'IBM Plex Mono',monospace;font-size:15px;letter-spacing:.1em}
+.bloco ol{list-style:none;columns:2;column-gap:36px}
+.bloco li{padding:5px 0;color:#E6E1D4;break-inside:avoid}
+.bloco li span{font-family:'IBM Plex Mono',monospace;color:var(--dourado);font-weight:700;margin-right:12px}
+.preco-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.ficha{background:var(--panel);border:1.5px solid var(--linha);border-radius:22px;padding:34px;display:flex;flex-direction:column}
+.ficha.destaque{border:2.5px solid var(--dourado);background:linear-gradient(180deg,var(--panel2),var(--panel));position:relative}
+.selo{position:absolute;top:-16px;left:30px;background:var(--coral);color:#060D18;font-family:'IBM Plex Mono',monospace;font-weight:800;font-size:13px;letter-spacing:.1em;padding:7px 16px;border-radius:999px}
+.ficha h3{font-size:28px;text-transform:uppercase}
+.valor{font-size:64px;font-weight:900;color:var(--dourado);line-height:1.1}
+.valor small{font-size:22px;color:var(--muted);font-weight:600}
+.ficha ul{list-style:none;margin:18px 0 26px;flex:1}
+.ficha li{padding:7px 0 7px 30px;position:relative;color:#E6E1D4}
+.ficha li::before{content:"✓";position:absolute;left:0;color:var(--dourado);font-weight:900}
+.garantia{display:flex;gap:20px;align-items:center;background:var(--panel);border:1px dashed var(--dourado);border-radius:18px;padding:26px;margin-top:26px}
+.garantia .num{font-size:64px}
+details{background:var(--panel);border:1px solid var(--linha);border-radius:14px;padding:20px 24px;margin-bottom:12px}
+summary{font-weight:800;font-size:18px;cursor:pointer}
+details p{color:#D8D3C6;margin-top:10px}
+footer{padding:44px 0 60px;border-top:1px solid var(--linha);color:var(--muted);font-size:14px}
+@media(max-width:820px){.hero-grid,.grid3,.grid2,.preco-grid{grid-template-columns:1fr}.galeria,.dentro{grid-template-columns:1fr 1fr}.bloco ol{columns:1}section{padding:52px 0}}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+  <div class="coords"><span>5°15′S · 52°00′O — Brasil</span><b>Edição 2026</b></div>
+  <div class="hero-grid">
+    <div>
+      <p class="kicker">Curioso Mapeado apresenta</p>
+      <h1>O Brasil<br><span class="ouro">explicado</span><br>no mapa</h1>
+      <p class="lead" style="margin-top:22px">50 curiosidades do país contadas do jeito que você já conhece do canal: <span class="serif">mapa de satélite, número conferido e fonte citada</span> — agora num almanaque visual para guardar, reler e presentear.</p>
+      <div class="chips"><span class="chip">50 CURIOSIDADES</span><span class="chip">6 BLOCOS TEMÁTICOS</span><span class="chip">70 PÁGINAS</span><span class="chip">QUIZ FINAL</span></div>
+      <a class="btn" href="#comprar">Quero meu almanaque</a>
+      <p class="micro">PDF · leitura no celular, tablet ou computador · acesso imediato</p>
+    </div>
+    <img class="capa" src="img/img-01.jpg" alt="Capa do almanaque O Brasil Explicado no Mapa">
+  </div>
+</div></header>
+
+<section><div class="wrap">
+  <div class="coords"><span>23°33′S · 46°38′O — São Paulo</span><b>Por que este almanaque</b></div>
+  <h2>Um país continente, <span class="serif">50 histórias</span></h2>
+  <p class="lead">O Brasil é grande demais para caber num livro só — mas cabe, página a página, num mapa. Você vai atravessar uma fronteira que é uma rua só, descobrir onde o Ano-Novo chega quatro vezes, ver cidades que parecem outro país e recordes que parecem exagero. Não são: cada número vem com a fonte no rodapé da página.</p>
+  <div class="grid3" style="margin-top:36px">
+    <div class="card"><div class="num">50</div><h3>Curiosidades completas</h3><p>Uma por página: mapa de satélite como herói, texto curto e direto, card com o número que importa.</p></div>
+    <div class="card"><div class="num">6</div><h3>Blocos temáticos</h3><p>Fronteiras, cidades, recordes, imigração, natureza e história — uma rota de viagem pelo país inteiro.</p></div>
+    <div class="card"><div class="num">20</div><h3>Perguntas de quiz</h3><p>No fim, o teste: você prestou atenção? Gabarito comentado pelo próprio almanaque, página a página.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="coords"><span>33°41′S · 53°27′O — Chuí</span><b>A rota</b></div>
+  <h2>Seis paradas, <span class="serif">um país inteiro</span></h2>
+  <div class="rota">
+    <div class="parada"><div class="pin">1</div><div><h3>Fronteiras e extremos</h3><p>Os 10 vizinhos, a rua entre dois países, o norte de verdade e os quatro fusos horários.</p></div></div>
+    <div class="parada"><div class="pin">2</div><div><h3>Cidades e bairros</h3><p>A maior cidade do hemisfério sul, a capital em forma de avião e as gêmeas separadas por um rio.</p></div></div>
+    <div class="parada"><div class="pin">3</div><div><h3>Recordes do Brasil</h3><p>O rio que despeja um oceano, a cidade maior que a Grécia e a maior ilha de rio do planeta.</p></div></div>
+    <div class="parada"><div class="pin">4</div><div><h3>Brasil que parece outro país</h3><p>A cidade mais alemã, um pedaço do Japão em São Paulo, a Ucrânia brasileira e a Holanda das flores.</p></div></div>
+    <div class="parada"><div class="pin">5</div><div><h3>Natureza no mapa</h3><p>Seis biomas, dunas que enchem de lagoas, a pororoca e o rio que corre pelo céu.</p></div></div>
+    <div class="parada"><div class="pin">6</div><div><h3>História no mapa</h3><p>Três capitais, a estrada do ouro, a ferrovia do diabo e o Brasil que escapou da linha de Tordesilhas.</p></div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="coords"><span>02°32′S · 43°07′O — Lençóis</span><b>Por dentro</b></div>
+  <h2>Por dentro <span class="serif">do almanaque</span></h2>
+  <p class="lead" style="margin-bottom:30px">Páginas reais da edição final — nada de mockup. Mapa de satélite, coordenadas no topo, fonte no rodapé: o mesmo padrão visual dos vídeos e carrosséis do Curioso Mapeado.</p>
+  <div class="dentro"><img src="img/img-08.jpg" alt="Por dentro do almanaque"><img src="img/img-09.jpg" alt="Por dentro do almanaque"><img src="img/img-10.jpg" alt="Por dentro do almanaque"></div>
+  <div class="galeria" style="margin-top:18px"><img src="img/img-02.jpg" alt="Página do almanaque"><img src="img/img-03.jpg" alt="Página do almanaque"><img src="img/img-04.jpg" alt="Página do almanaque"><img src="img/img-05.jpg" alt="Página do almanaque"><img src="img/img-06.jpg" alt="Página do almanaque"><img src="img/img-07.jpg" alt="Página do almanaque"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="coords"><span>25°41′S · 54°26′O — Iguaçu</span><b>Bônus da Edição Completa</b></div>
+  <h2>Na Completa, <span class="serif">o mapa sai da tela</span></h2>
+  <div class="grid3">
+    <div class="card"><img src="img/img-11.jpg" alt="Pôster do almanaque" style="width:100%;border-radius:12px;margin-bottom:16px"><h3>12 pôsteres para imprimir</h3><p>Os mapas mais bonitos do almanaque em A4, com margem para imprimir também em A3. Parede de quarto, sala de aula ou escritório.</p></div>
+    <div class="card"><div class="num">20</div><h3>Quiz imprimível</h3><p>Versão em papel do quiz final, com gabarito separado. Para brincar em família ou aplicar em sala de aula.</p></div>
+    <div class="card"><img src="img/img-12.jpg" alt="Wallpaper de celular" style="width:100%;max-height:340px;object-fit:cover;border-radius:12px;margin-bottom:16px"><h3>10 wallpapers de satélite</h3><p>Lençóis, Iguaçu, Noronha, Pantanal e mais, em alta resolução para a tela do seu celular.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="coords"><span>15°47′S · 47°52′O — Brasília</span><b>Para quem é</b></div>
+  <div class="grid2">
+    <div class="card"><h3 style="color:var(--dourado)">É para você se…</h3>
+      <p>✓ Você salva os carrosséis e comenta os rankings do canal<br>✓ Ama geografia, mapas e curiosidades do Brasil<br>✓ É professor e quer material visual pronto para projetar e imprimir<br>✓ Quer um presente diferente para quem ama o Brasil</p></div>
+    <div class="card"><h3 style="color:var(--coral)">Não é para você se…</h3>
+      <p>✗ Você procura apostila de ENEM ou concurso (aqui é curiosidade, não cursinho)<br>✗ Você quer aprender a produzir vídeos de mapa (isso é o nosso outro produto, o Mapas que Prendem)<br>✗ Você prefere texto longo e acadêmico a mapa e número direto</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="coords"><span>03°07′S · 60°01′O — Manaus</span><b>Sumário completo</b></div>
+  <h2>As 50 curiosidades, <span class="serif">uma a uma</span></h2>
+  <div class="bloco"><h3><em>Bloco 1</em> · Fronteiras e extremos</h3><ol><li><span>01</span>Só dois vizinhos ficaram de fora</li><li><span>02</span>A rua que separa dois países</li><li><span>03</span>O norte de verdade não é o Oiapoque</li><li><span>04</span>O Ano-Novo chega quatro vezes</li><li><span>05</span>Um pedaço de Pernambuco no meio do Atlântico</li><li><span>06</span>Um país, duas Uniões Europeias</li><li><span>07</span>A maior fronteira da França fica na Amazônia</li><li><span>08</span>Onde o Brasil termina, no fundo da floresta</li></ol></div><div class="bloco"><h3><em>Bloco 2</em> · Cidades e bairros</h3><ol><li><span>09</span>A maior cidade do hemisfério sul</li><li><span>10</span>A capital em forma de avião</li><li><span>11</span>Duas cidades, um rio, dois estados</li><li><span>12</span>A capital cortada pelo meio do mundo</li><li><span>13</span>Cidades que parecem frases</li><li><span>14</span>Dois rios que se recusam a misturar</li><li><span>15</span>A cidade que desenhou o ônibus rápido</li><li><span>16</span>Três países num só olhar</li><li><span>17</span>A maior comunidade do Brasil</li><li><span>18</span>A cidade que o ouro construiu</li></ol></div><div class="bloco"><h3><em>Bloco 3</em> · Recordes do Brasil</h3><ol><li><span>19</span>O rio que despeja um oceano</li><li><span>20</span>Uma cidade maior que a Grécia</li><li><span>21</span>833 moradores e um prefeito</li><li><span>22</span>A praia que não acaba</li><li><span>23</span>De Fortaleza ao Uruguai de asfalto</li><li><span>24</span>O teto do Brasil fica na Amazônia</li><li><span>25</span>A floresta que o Rio plantou</li><li><span>26</span>Um oceano escondido sob a Amazônia</li><li><span>27</span>A usina que bateu o recorde mundial</li><li><span>28</span>A maior ilha de rio do planeta</li></ol></div><div class="bloco"><h3><em>Bloco 4</em> · Brasil que parece outro país</h3><ol><li><span>29</span>A cidade mais alemã do Brasil</li><li><span>30</span>Um pedaço do Japão em São Paulo</li><li><span>31</span>A Itália que virou vinho</li><li><span>32</span>O Líbano na Tríplice Fronteira</li><li><span>33</span>Holanda, América, Brasil</li><li><span>34</span>A Ucrânia brasileira</li><li><span>35</span>A Pequena Seul paulistana</li><li><span>36</span>Munique em Santa Catarina</li></ol></div><div class="bloco"><h3><em>Bloco 5</em> · Natureza no mapa</h3><ol><li><span>37</span>Um país, seis mundos</li><li><span>38</span>O deserto que enche de lagoas</li><li><span>39</span>Quando o mar empurra o rio</li><li><span>40</span>O “deserto” que não é deserto</li><li><span>41</span>275 cachoeiras numa só frente</li><li><span>42</span>A planície que vira um mar raso</li><li><span>43</span>O rio que corre pelo céu</li><li><span>44</span>A floresta onde mora o Brasil</li></ol></div><div class="bloco"><h3><em>Bloco 6</em> · História no mapa</h3><ol><li><span>45</span>Três capitais, três Brasis</li><li><span>46</span>A estrada por onde descia o ouro</li><li><span>47</span>Uma capital em menos de quatro anos</li><li><span>48</span>A “ferrovia do diabo”</li><li><span>49</span>O Brasil que escapou da linha</li><li><span>50</span>A cidade da liberdade na serra</li></ol></div>
+</div></section>
+
+<section id="comprar"><div class="wrap">
+  <div class="coords"><span>22°54′S · 43°12′O — Rio de Janeiro</span><b>Escolha sua edição</b></div>
+  <h2>Garanta o seu <span class="serif">almanaque</span></h2>
+  <div class="preco-grid" style="margin-top:44px">
+    <div class="ficha">
+      <h3>Edição Digital</h3>
+      <div class="valor"><small>R$</small> 27</div>
+      <p style="color:var(--muted)">Pagamento único · acesso imediato</p>
+      <ul>
+        <li>Almanaque completo em PDF (70 páginas)</li>
+        <li>50 curiosidades com mapas de satélite</li>
+        <li>Quiz final de 20 perguntas com gabarito</li>
+        <li>Links clicáveis para o canal e o Instagram</li>
+        <li>Leitura no celular, tablet e computador</li>
+      </ul>
+      <!-- PLACEHOLDER: substituir #checkout-digital pelo link do checkout da Edição Digital na Kiwify -->
+      <a class="btn ghost" href="#checkout-digital" style="text-align:center">Quero a Digital — R$ 27</a>
+    </div>
+    <div class="ficha destaque">
+      <div class="selo">MAIS COMPLETA · MELHOR VALOR</div>
+      <h3>Edição Completa</h3>
+      <div class="valor"><small>R$</small> 37</div>
+      <p style="color:var(--muted)">Pagamento único · acesso imediato</p>
+      <ul>
+        <li><b>Tudo da Edição Digital</b></li>
+        <li>12 pôsteres A4/A3 para imprimir</li>
+        <li>Quiz imprimível com gabarito separado</li>
+        <li>10 wallpapers de satélite para o celular</li>
+        <li>Arquivos organizados, prontos para baixar</li>
+      </ul>
+      <!-- PLACEHOLDER: substituir #checkout-completa pelo link do checkout da Edição Completa na Kiwify -->
+      <a class="btn" href="#checkout-completa" style="text-align:center">Quero a Completa — R$ 37</a>
+    </div>
+  </div>
+  <div class="garantia">
+    <div class="num">7</div>
+    <div><h3 style="text-transform:uppercase">Dias de garantia</h3>
+    <p style="color:#D8D3C6">Comprou, leu e não era para você? Em até 7 dias, você pede o reembolso e recebe 100% do valor de volta, sem burocracia. O risco é nosso.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="coords"><span>08°03′S · 34°52′O — Recife</span><b>Perguntas frequentes</b></div>
+  <h2>Dúvidas <span class="serif">frequentes</span></h2>
+  <details><summary>Como recebo o almanaque?</summary><p>Logo após a confirmação do pagamento, você recebe o acesso para baixar os arquivos. É um produto digital: não há envio físico.</p></details>
+  <details><summary>Em quais aparelhos consigo ler?</summary><p>Em qualquer celular, tablet ou computador que abra PDF. O formato foi pensado para leitura confortável na tela do celular, e os pôsteres da Edição Completa são feitos para imprimir.</p></details>
+  <details><summary>Os dados são confiáveis?</summary><p>Cada curiosidade traz a fonte citada no rodapé da página — IBGE, ICMBio, órgãos públicos e instituições reconhecidas. No fim do almanaque há o índice completo de fontes e créditos das imagens de satélite.</p></details>
+  <details><summary>Sou professor. Posso usar em sala de aula?</summary><p>Sim: projetar as páginas e imprimir os pôsteres e o quiz para a sua turma está liberado no uso em sala. Só não vale redistribuir ou revender os arquivos.</p></details>
+  <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional. Basta pedir o reembolso dentro do prazo para receber o valor integral de volta.</p></details>
+  <details><summary>Qual a diferença entre as edições?</summary><p>A Digital (R$ 27) é o almanaque completo em PDF. A Completa (R$ 37) traz tudo isso mais os 12 pôsteres para imprimir, o quiz imprimível e os 10 wallpapers de celular.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b style="color:var(--creme)">CURIOSO MAPEADO</b> · O mundo explicado no mapa</p>
+  <p style="margin-top:8px">Imagens de satélite: Esri World Imagery. Contornos: Natural Earth e malha territorial do IBGE. Produto digital independente, sem vínculo com os órgãos citados como fonte.</p>
+</div></footer>
+
+</body>
+</html>
